@@ -1,0 +1,18 @@
+.sf-main[data-surface='plugin.github-assignments.repositories'][data-role='watch.root'] {
+  display: flex; flex-direction: column; overflow: hidden; padding: 16px;
+  max-width: 860px; margin: 0 auto; width: 100%;
+}
+[data-surface='plugin.github-assignments.repositories'] [data-role='watch.row'] {
+  padding: 12px 0; border-bottom: 1px solid var(--l2); flex-shrink: 0;
+  flex-wrap: wrap; align-items: center;
+}
+[data-surface='plugin.github-assignments.repositories'] [data-role='watch.name'],
+[data-surface='plugin.github-assignments.repositories'] [data-role='watch.input'] {
+  flex: 1 1 0; min-width: 0;
+}
+[data-surface='plugin.github-assignments.repositories'] [data-role='watch.name'] {
+  align-items: flex-start; flex-basis: 240px; overflow-wrap: anywhere;
+}
+[data-surface='plugin.github-assignments.repositories'] .sf-scroll,
+[data-surface='plugin.github-assignments.repositories'] .sf-scroll > .sf-scroll-view { height: 0 !important; flex-grow: 1 !important; }
+[data-surface='plugin.github-assignments.repositories'] .sf-scroll-view { overflow: auto; }

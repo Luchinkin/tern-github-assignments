@@ -1,0 +1,18 @@
+schema = 1
+id = "github-assignments"
+name = "GitHub Assignments"
+version = "0.2.0"
+description = "Get notified when a new issue is assigned to you at creation. Uses GitHub CLI."
+host = "host.luau"
+window = "window.luau"
+styles = ["manager.css"]
+
+[[blocks]]
+id = "repositories"
+title = "GitHub Repositories"
+icon = "settings"
+
+[[blocks]]
+id = "inbox"
+title = "GitHub Assignments"
+palette = false
